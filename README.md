@@ -2,7 +2,7 @@
 
 A conversational AI astrologer built with LangGraph, FastAPI, and React. Aradhana computes real birth charts using Swiss Ephemeris, reasons over live planetary data with tools, and responds with warmth and spiritual care.
 
-**Live demo:** Record and add link here
+
 
 ---
 
